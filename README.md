@@ -107,16 +107,17 @@ const tanishk = {
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="chart" /> GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tanishktewetia&show_icons=true&count_private=true&include_all_commits=true&theme=transparent&hide_border=true&title_color=ff6b1a&icon_color=ff6b1a&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishktewetia&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=ff6b1a&text_color=c9d1d9" alt="Top languages" />
+  <img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details and contributions" />
+</p>
+
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed languages" />
+  <img height="180" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Tanishktewetia&theme=transparent&hide_border=true&ring=ff6b1a&fire=ff6b1a&currStreakLabel=ff6b1a&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishktewetia&bg_color=0d1117&color=c9d1d9&line=ff6b1a&point=ffffff&area=true&area_color=ff6b1a&hide_border=true" alt="Contribution graph" />
 </p>
 
 <p align="center">
