@@ -30,7 +30,7 @@ const tanishk = {
   now:        "AI Evaluation Contractor @ Mercor: red-teaming frontier AI coding agents",
   building:   "FerryClip: encrypted clipboard sync for Android, Windows & macOS",
   education:  "B.Tech CSE (AI & ML) @ SRM Institute of Science and Technology, 2028",
-  languages:  ["TypeScript", "Python", "C#", "Kotlin", "Swift", "PHP"],
+  languages:  ["TypeScript", "Python", "Java", "C#", "Kotlin", "Swift", "PHP"],
   interests:  ["AI agents", "LLM evaluation", "backend systems", "secure networking"],
   lookingFor: "SDE & AI engineering internships (Delhi NCR or remote)",
   funFact:    "I get paid to find bugs that frontier AI agents can't fix 🐛",
@@ -39,7 +39,7 @@ const tanishk = {
 
 - 🧪 **Now:** red-teaming frontier AI coding agents at **Mercor** (100+ tasks, 98% acceptance) and ranking Hindi LLM responses for multilingual training data
 - 🚀 **Shipping:** [FerryClip](https://github.com/Tanishktewetia/FerryClip), three native clients, mutual TLS 1.3, no cloud server
-- 💼 **Freelancing since 2024:** 4 client websites with custom PHP/MySQL backends and admin panels
+- 💼 **Freelancing since 2024:** 4 client websites with custom backends and admin panels
 - 🎯 **Open to:** Software Engineer, AI Engineer and Full-Stack internships
 
 ---
@@ -77,26 +77,61 @@ const tanishk = {
       <br/><br/><a href="https://pollpoint.vercel.app">🌐 pollpoint.vercel.app</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tanishktewetia/sih_67">🌊 OceanScope</a></h3>
-      3D ocean data explorer for Smart India Hackathon (INCOIS): Copernicus reanalysis over the Bay of Bengal with real Argo floats.<br/><br/>
-      ⚡ Cyclone heat potential computed in-browser · payloads cut to about 341 KB with binary GPU textures<br/><br/>
+      <h3><a href="https://github.com/Tanishktewetia/ocean-scope">🌊 OceanScope</a></h3>
+      3D ocean intelligence for India's EEZ, built for Smart India Hackathon (INCOIS): Copernicus model volumes with real Argo and BGC-Argo floats.<br/><br/>
+      🌀 Animated currents · model-vs-float validation (RMSE) · WMS/WCS endpoints for GIS tools<br/><br/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <br/><br/><a href="https://oceanscope-eight.vercel.app">🌐 oceanscope-eight.vercel.app</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Tanishktewetia/sendflow">✉️ SendFlow</a></h3>
+      Full-stack bulk email platform: CSV contact import, personalized HTML campaigns and a sending queue you can pause and resume.<br/><br/>
+      🔌 Gmail, Outlook, SMTP and Resend providers · JWT auth · Flyway migrations<br/><br/>
+      <img src="https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <br/><br/><a href="https://sendflow-delta.vercel.app">🌐 sendflow-delta.vercel.app</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Tanishktewetia/leadmapper">📇 LeadMapper</a></h3>
+      Opens Excel or CSV lead lists in the browser and turns every row into one-click WhatsApp and call outreach. Nothing is uploaded.<br/><br/>
+      🔒 Client-side parsing · automatic phone-column detection · CSV export<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/SheetJS-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+      <br/><br/><a href="https://leadmapper.vercel.app">🌐 leadmapper.vercel.app</a>
+    </td>
+  </tr>
 </table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Ocean-Viz](https://github.com/Tanishktewetia/Ocean-Viz) | First SIH prototype: cut-open 3D ocean volumes from Copernicus GLORYS12 reanalysis | React Three Fiber, FastAPI |
+| [ConsolidaPy](https://github.com/Tanishktewetia/ConsolidaPy) | Desktop tool that merges a folder of Excel workbooks while keeping formatting | Python, Tkinter, pandas |
+| [Credential Blur OCR Lab](https://github.com/Tanishktewetia/Credential_blur_ocr_lab) | Finds passwords and API keys on screen with OCR and blacks them out | C#, WPF, Windows OCR |
+| [Mobile Price Classification Lab](https://github.com/Tanishktewetia/ann-project) | 12 ML models compared, with a static report site and SHAP plots | scikit-learn, JavaScript |
+| [Placement Data Analysis](https://github.com/Tanishktewetia/Placement_Data_Analysis) | Filterable dashboard over three years of campus placement data | HTML, CSS, JavaScript |
+| [SmileConnect](https://github.com/Tanishktewetia/smile_connect) | Dental clinic website with appointment booking | React, Express, Supabase |
+
+</details>
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" alt="tools" /> Tech stack
 
 <p align="center"><b>Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cs,kotlin,swift,php,cpp,html,css&theme=dark&perline=10" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cs,kotlin,swift,php,cpp,html,css&theme=dark&perline=11" alt="Languages" />
 </p>
 <p align="center"><b>Frameworks & apps</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,fastapi,threejs,dotnet,androidstudio&theme=dark&perline=10" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,spring,fastapi,threejs,dotnet,androidstudio&theme=dark&perline=10" alt="Frameworks" />
 </p>
 <p align="center"><b>Data, cloud & tools</b><br/><br/>
   <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,docker,git,githubactions,azure,vercel,figma&theme=dark&perline=10" alt="Tools" />
