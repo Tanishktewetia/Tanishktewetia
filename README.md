@@ -58,36 +58,6 @@ const tanishk = {
       <br/><br/><a href="https://www.ferryclip.app/">🌐 ferryclip.app</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tanishktewetia/gemini_live_share_for_windows">🎙️ Gemini Live Share</a></h3>
-      A Windows voice agent on the Gemini Live API that sees your screen and walks you through tasks, plus a Chrome/Edge browser agent.<br/><br/>
-      🛡️ On-device OCR redaction blacks out passwords and API keys before any frame is saved<br/><br/>
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-      <img src="https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-      <img src="https://img.shields.io/badge/Gemini%20Live%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tanishktewetia/PollPoint">📊 PollPoint</a></h3>
-      Survey and rewards platform on an append-only points ledger, with Gemini-powered survey import from PDFs and docs.<br/><br/>
-      🧱 Row Level Security · idempotent awards · Playwright E2E + concurrency tests<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <br/><br/><a href="https://pollpoint.vercel.app">🌐 pollpoint.vercel.app</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tanishktewetia/ocean-scope">🌊 OceanScope</a></h3>
-      3D ocean intelligence for India's EEZ, built for Smart India Hackathon (INCOIS): Copernicus model volumes with real Argo and BGC-Argo floats.<br/><br/>
-      🌀 Animated currents · model-vs-float validation (RMSE) · WMS/WCS endpoints for GIS tools<br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      <br/><br/><a href="https://oceanscope-eight.vercel.app">🌐 oceanscope-eight.vercel.app</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/Tanishktewetia/sendflow">✉️ SendFlow</a></h3>
       Full-stack bulk email platform: CSV contact import, personalized HTML campaigns and a sending queue you can pause and resume.<br/><br/>
       🔌 Gmail, Outlook, SMTP and Resend providers · JWT auth · Flyway migrations<br/><br/>
@@ -96,14 +66,23 @@ const tanishk = {
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       <br/><br/><a href="https://sendflow-delta.vercel.app">🌐 sendflow-delta.vercel.app</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tanishktewetia/leadmapper">📇 LeadMapper</a></h3>
-      Opens Excel or CSV lead lists in the browser and turns every row into one-click WhatsApp and call outreach. Nothing is uploaded.<br/><br/>
-      🔒 Client-side parsing · automatic phone-column detection · CSV export<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/SheetJS-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-      <br/><br/><a href="https://leadmapper.vercel.app">🌐 leadmapper.vercel.app</a>
+      <h3><a href="https://github.com/Tanishktewetia/gemini_live_share_for_windows">🎙️ Gemini Live Share</a></h3>
+      A Windows voice agent on the Gemini Live API that sees your screen and walks you through tasks, plus a Chrome/Edge browser agent.<br/><br/>
+      🛡️ On-device OCR redaction blacks out passwords and API keys before any frame is saved<br/><br/>
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
+      <img src="https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gemini%20Live%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Tanishktewetia/pollpoint-qa-agent">🤖 PollPoint QA Agent</a></h3>
+      Event-driven AI agent where synthetic participants with their own personas take every PollPoint survey end to end in a headless browser and verify the points the ledger credits.<br/><br/>
+      🔁 Self-healing retries · human-in-the-loop escalation · 611 pytest tests · Docker Compose + one-click Windows app<br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
     </td>
   </tr>
 </table>
@@ -114,6 +93,9 @@ const tanishk = {
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [PollPoint](https://github.com/Tanishktewetia/PollPoint) | Survey and rewards platform on an append-only points ledger with Gemini-powered survey import | Next.js, Supabase, TypeScript |
+| [OceanScope](https://github.com/Tanishktewetia/ocean-scope) | 3D ocean intelligence for India's EEZ, built for Smart India Hackathon (INCOIS) | React, Three.js, FastAPI |
+| [LeadMapper](https://github.com/Tanishktewetia/leadmapper) | Turns Excel or CSV lead lists into one-click WhatsApp and call outreach, fully client-side | Next.js, TypeScript, SheetJS |
 | [Ocean-Viz](https://github.com/Tanishktewetia/Ocean-Viz) | First SIH prototype: cut-open 3D ocean volumes from Copernicus GLORYS12 reanalysis | React Three Fiber, FastAPI |
 | [ConsolidaPy](https://github.com/Tanishktewetia/ConsolidaPy) | Desktop tool that merges a folder of Excel workbooks while keeping formatting | Python, Tkinter, pandas |
 | [Credential Blur OCR Lab](https://github.com/Tanishktewetia/Credential_blur_ocr_lab) | Finds passwords and API keys on screen with OCR and blacks them out | C#, WPF, Windows OCR |
